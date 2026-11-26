@@ -1,0 +1,295 @@
+{
+  "seed": 42,
+  "feature_spec": {
+    "morgan_radius": 2,
+    "morgan_bits": 2048,
+    "descriptors": [
+      "MolWt",
+      "MolLogP",
+      "TPSA",
+      "HDonors",
+      "HAcceptors",
+      "RotBonds",
+      "Rings",
+      "AromaticRings",
+      "FractionCSP3",
+      "QED"
+    ]
+  },
+  "targets": {
+    "bace1": {
+      "target": "bace1",
+      "model_file": "model_bace1.json",
+      "model_sha256": "c4ff4da77f92a74360829912d1b0bce2956f624ee4e8b3fd90760b41da7b5a91",
+      "rows": 8083,
+      "scaffolds": 2940,
+      "metrics": {
+        "n": 1618,
+        "positives": 1467,
+        "auc": 0.9493718315072883,
+        "pr_auc": 0.9943158934785821,
+        "f1": 0.9642020742723318,
+        "mcc": 0.5489745324343162,
+        "brier": 0.04694395512342453,
+        "best_iteration": 165,
+        "train_size": 5656,
+        "val_size": 809,
+        "test_size": 1618,
+        "train_positives": 5123,
+        "test_positives": 1467,
+        "cv": [
+          {
+            "auc": 0.9409938454524732,
+            "pr_auc": 0.9931397587115807
+          },
+          {
+            "auc": 0.9292357257593459,
+            "pr_auc": 0.9897802764570165
+          },
+          {
+            "auc": 0.9028808099401749,
+            "pr_auc": 0.9867982410167533
+          },
+          {
+            "auc": 0.9476398218457944,
+            "pr_auc": 0.9919823633303927
+          },
+          {
+            "auc": 0.9311550851357571,
+            "pr_auc": 0.990720049947406
+          }
+        ],
+        "cv_auc_mean": 0.930381057626709,
+        "cv_auc_sd": 0.015288366389490769
+      },
+      "split": {
+        "train": 5656,
+        "val": 809,
+        "test": 1618,
+        "train_scaffolds": 2123,
+        "val_scaffolds": 324,
+        "test_scaffolds": 494
+      }
+    },
+    "gsk3b": {
+      "target": "gsk3b",
+      "model_file": "model_gsk3b.json",
+      "model_sha256": "5a5abca910baca16e5316f42113fb23f589aa64d00e38802c800f5010d6ec50b",
+      "rows": 4071,
+      "scaffolds": 1826,
+      "metrics": {
+        "n": 822,
+        "positives": 735,
+        "auc": 0.8874032371569317,
+        "pr_auc": 0.9832284555520234,
+        "f1": 0.9575440888308295,
+        "mcc": 0.4801168544714896,
+        "brier": 0.0641571581363678,
+        "best_iteration": 48,
+        "train_size": 2838,
+        "val_size": 411,
+        "test_size": 822,
+        "train_positives": 2594,
+        "test_positives": 735,
+        "cv": [
+          {
+            "auc": 0.8833493898522801,
+            "pr_auc": 0.9829928579247903
+          },
+          {
+            "auc": 0.9519845857418111,
+            "pr_auc": 0.9945275902805848
+          },
+          {
+            "auc": 0.91123712998713,
+            "pr_auc": 0.9841207168837941
+          },
+          {
+            "auc": 0.8131414415477174,
+            "pr_auc": 0.9755394185602597
+          },
+          {
+            "auc": 0.9251700680272109,
+            "pr_auc": 0.9906585565853401
+          }
+        ],
+        "cv_auc_mean": 0.89697652303123,
+        "cv_auc_sd": 0.047409171052416266
+      },
+      "split": {
+        "train": 2838,
+        "val": 411,
+        "test": 822,
+        "train_scaffolds": 1239,
+        "val_scaffolds": 210,
+        "test_scaffolds": 378
+      }
+    }
+  },
+  "admet": {
+    "BBB_Martins": {
+      "endpoint": "BBB_Martins",
+      "task": "classification",
+      "model_file": "admet_bbb_martins.json",
+      "model_sha256": "c85f699d6acddf4ba833ccd5db1ccd2d11d3c358637a9b8c6e2675dc76c5a46c",
+      "rows": 2039,
+      "metrics": {
+        "n": 477,
+        "positives": 353,
+        "auc": 0.8683861829480032,
+        "pr_auc": 0.9467129215869765,
+        "f1": 0.8945260347129506,
+        "mcc": 0.5339414966108761,
+        "brier": 0.11853638291358948,
+        "best_iteration": 183,
+        "train_size": 1308,
+        "val_size": 254,
+        "test_size": 477
+      },
+      "label": "BBB permeability"
+    },
+    "CYP3A4_Veith": {
+      "endpoint": "CYP3A4_Veith",
+      "task": "classification",
+      "model_file": "admet_cyp3a4_veith.json",
+      "model_sha256": "6eff4d2f13de37052c4c457b18a19459180e7428e4ce510beba0441646c55579",
+      "rows": 12328,
+      "metrics": {
+        "n": 2466,
+        "positives": 1092,
+        "auc": 0.9017193989901414,
+        "pr_auc": 0.876938273043576,
+        "f1": 0.775992438563327,
+        "mcc": 0.608936576904755,
+        "brier": 0.1271245926618576,
+        "best_iteration": 499,
+        "train_size": 8629,
+        "val_size": 1233,
+        "test_size": 2466
+      },
+      "label": "CYP3A4 inhibition"
+    },
+    "hERG": {
+      "endpoint": "hERG",
+      "task": "classification",
+      "model_file": "admet_herg.json",
+      "model_sha256": "4d35cf301e9f03adb4e88e53bc5820ca4d982d6e9f6241d02583cd672b5dd519",
+      "rows": 655,
+      "metrics": {
+        "n": 131,
+        "positives": 86,
+        "auc": 0.8509043927648579,
+        "pr_auc": 0.9225671640772694,
+        "f1": 0.8316831683168316,
+        "mcc": 0.39615305372207926,
+        "brier": 0.17366313934326172,
+        "best_iteration": 10,
+        "train_size": 455,
+        "val_size": 69,
+        "test_size": 131
+      },
+      "label": "hERG blockade"
+    },
+    "HIA_Hou": {
+      "endpoint": "HIA_Hou",
+      "task": "classification",
+      "model_file": "admet_hia_hou.json",
+      "model_sha256": "ef46f508c539f4bf076197967c55294a0672891baa12f2ef91a6c7698accd85b",
+      "rows": 578,
+      "metrics": {
+        "n": 136,
+        "positives": 115,
+        "auc": 0.906832298136646,
+        "pr_auc": 0.9767590663771127,
+        "f1": 0.9539748953974896,
+        "mcc": 0.6562364470257959,
+        "brier": 0.06711913645267487,
+        "best_iteration": 77,
+        "train_size": 384,
+        "val_size": 58,
+        "test_size": 136
+      },
+      "label": "human intestinal absorption"
+    },
+    "Pgp_Broccatelli": {
+      "endpoint": "Pgp_Broccatelli",
+      "task": "classification",
+      "model_file": "admet_pgp_broccatelli.json",
+      "model_sha256": "7dc0f3e05dcffb4e67aa5f58c1f726425e41d9a5b85469b6eb625cc680a4e24e",
+      "rows": 1219,
+      "metrics": {
+        "n": 244,
+        "positives": 140,
+        "auc": 0.9283653846153846,
+        "pr_auc": 0.9504150146555788,
+        "f1": 0.8745519713261649,
+        "mcc": 0.7071176420997428,
+        "brier": 0.10247012972831726,
+        "best_iteration": 139,
+        "train_size": 825,
+        "val_size": 150,
+        "test_size": 244
+      },
+      "label": "P-gp substrate"
+    },
+    "Bioavailability_Ma": {
+      "endpoint": "Bioavailability_Ma",
+      "task": "classification",
+      "model_file": "admet_bioavailability_ma.json",
+      "model_sha256": "7d4d4118e63884342fc8e877e3d23396fcb3fef6c6e087af6a5c57a90d79c798",
+      "rows": 640,
+      "metrics": {
+        "n": 128,
+        "positives": 100,
+        "auc": 0.6157142857142857,
+        "pr_auc": 0.8334430265645844,
+        "f1": 0.8771929824561403,
+        "mcc": 0.0,
+        "brier": 0.1647500991821289,
+        "best_iteration": 6,
+        "train_size": 448,
+        "val_size": 64,
+        "test_size": 128
+      },
+      "label": "oral bioavailability"
+    },
+    "Lipophilicity_AstraZeneca": {
+      "endpoint": "Lipophilicity_AstraZeneca",
+      "task": "regression",
+      "model_file": "admet_lipophilicity_astrazeneca.json",
+      "model_sha256": "5a831f48404346edaf40dc82aec4569d9d56bd92e4a25350ec73a9d97dfc1ec1",
+      "rows": 4200,
+      "metrics": {
+        "n": 840,
+        "rmse": 0.722089478757835,
+        "mae": 0.5544123343642264,
+        "r2": 0.637977220666559,
+        "best_iteration": 289,
+        "train_size": 2940,
+        "val_size": 420,
+        "test_size": 840
+      },
+      "label": "logD"
+    },
+    "Solubility_AqSolDB": {
+      "endpoint": "Solubility_AqSolDB",
+      "task": "regression",
+      "model_file": "admet_solubility_aqsoldb.json",
+      "model_sha256": "95ebd2128c02d68fd82aa91704c30873913c33dbb7bb3d516e07496a83bafcea",
+      "rows": 9980,
+      "metrics": {
+        "n": 1997,
+        "rmse": 1.2379719250176353,
+        "mae": 0.8628792880285381,
+        "r2": 0.7319110513859102,
+        "best_iteration": 234,
+        "train_size": 6984,
+        "val_size": 999,
+        "test_size": 1997
+      },
+      "label": "aqueous solubility"
+    }
+  },
+  "split_policy": "Murcko scaffold groups; 20% test, 10% val by scaffold; no scaffold crosses splits",
+  "elapsed_seconds": 240.2
+}

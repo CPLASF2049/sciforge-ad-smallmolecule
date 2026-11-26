@@ -1,0 +1,1323 @@
+{
+  "rdkit": "2026.09.2",
+  "endpoints": {
+    "bace1": {
+      "test_rows": 2,
+      "validation_rows": 0,
+      "verdict": "confirmed_cross_split_feature_identity",
+      "pairs": [
+        {
+          "rows": [
+            5,
+            13
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5,
+                13
+              ],
+              "verdict": "same_feature_vector_different_2d_structure",
+              "smiles": [
+                "CCC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(C)=O)[C@@H](O)CC(=O)N[C@@H](Cc1ccccc1)[C@@H](O)CC(=O)N[C@H](C(=O)NCc1ccc(C(=O)O)cc1)C(C)C",
+                "CCC(C)C[C@H](NC(=O)C[C@H](O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)NC(C)=O)[C@@H](O)CC(=O)N[C@H](C(=O)NCc1ccc(C(=O)O)cc1)C(C)C"
+              ]
+            }
+          ],
+          "scaffold": [
+            "O=C(CCCCc1ccccc1)NCC(=O)NCc1ccccc1",
+            "O=C(CCCCc1ccccc1)NCCCC(=O)NCC(=O)NCc1ccccc1"
+          ]
+        },
+        {
+          "rows": [
+            527,
+            529
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                527,
+                529
+              ],
+              "verdict": "same_feature_vector_different_2d_structure",
+              "smiles": [
+                "C[C@@H](NC(=O)c1cc(C(=O)N[C@@H](Cc2ccccc2)[C@H](O)CNC2CC2)cc2c1CCCCO2)c1ccccc1",
+                "C[C@@H](NC(=O)c1cc2c(c(C(=O)N[C@@H](Cc3ccccc3)[C@H](O)CNC3CC3)c1)CCCCO2)c1ccccc1"
+              ]
+            }
+          ],
+          "scaffold": [
+            "O=C(NC(CCNC1CC1)Cc1ccccc1)c1cc2c(c(C(=O)NCc3ccccc3)c1)CCCCO2",
+            "O=C(NCc1ccccc1)c1cc2c(c(C(=O)NC(CCNC3CC3)Cc3ccccc3)c1)CCCCO2"
+          ]
+        }
+      ]
+    },
+    "gsk3b": {
+      "test_rows": 0,
+      "validation_rows": 0,
+      "verdict": "no_cross_split_feature_identity"
+    },
+    "BBB_Martins": {
+      "test_rows": 0,
+      "validation_rows": 0,
+      "verdict": "no_cross_split_feature_identity"
+    },
+    "CYP3A4_Veith": {
+      "test_rows": 2,
+      "validation_rows": 0,
+      "verdict": "confirmed_cross_split_feature_identity",
+      "pairs": [
+        {
+          "rows": [
+            3916,
+            6634
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                3916,
+                6634
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C[C@@H](C[C@H](N)C(=O)O)C(=O)O",
+                "C[C@H](C[C@H](N)C(=O)O)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            6418,
+            6419
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                6418,
+                6419
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "N[C@H](CCP(=O)(O)O)C(=O)O",
+                "N[C@@H](CCP(=O)(O)O)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        }
+      ]
+    },
+    "hERG": {
+      "test_rows": 0,
+      "validation_rows": 0,
+      "verdict": "no_cross_split_feature_identity"
+    },
+    "HIA_Hou": {
+      "test_rows": 0,
+      "validation_rows": 0,
+      "verdict": "no_cross_split_feature_identity"
+    },
+    "Pgp_Broccatelli": {
+      "test_rows": 0,
+      "validation_rows": 0,
+      "verdict": "no_cross_split_feature_identity"
+    },
+    "Bioavailability_Ma": {
+      "test_rows": 0,
+      "validation_rows": 0,
+      "verdict": "no_cross_split_feature_identity"
+    },
+    "Lipophilicity_AstraZeneca": {
+      "test_rows": 2,
+      "validation_rows": 0,
+      "verdict": "confirmed_cross_split_feature_identity",
+      "pairs": [
+        {
+          "rows": [
+            775,
+            1799
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                775,
+                1799
+              ],
+              "verdict": "same_feature_vector_different_2d_structure",
+              "smiles": [
+                "Cn1c(-c2ccncc2)cc2onc(-c3ccccc3)c2c1=O",
+                "Cn1c(-c2ccccc2)cc2onc(-c3ccncc3)c2c1=O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "O=c1[nH]c(-c2ccncc2)cc2onc(-c3ccccc3)c12",
+            "O=c1[nH]c(-c2ccccc2)cc2onc(-c3ccncc3)c12"
+          ]
+        },
+        {
+          "rows": [
+            963,
+            4186
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                963,
+                4186
+              ],
+              "verdict": "same_feature_vector_different_2d_structure",
+              "smiles": [
+                "O=c1[nH]c2c(O)ccc([C@@H](O)CNCCCOCCNCCc3cccc(Cl)c3)c2s1",
+                "O=c1[nH]c2c(O)ccc([C@@H](O)CNCCOCCCNCCc3cccc(Cl)c3)c2s1"
+              ]
+            }
+          ],
+          "scaffold": [
+            "O=c1[nH]c2cccc(CCNCCCOCCNCCc3ccccc3)c2s1",
+            "O=c1[nH]c2cccc(CCNCCOCCCNCCc3ccccc3)c2s1"
+          ]
+        }
+      ]
+    },
+    "Solubility_AqSolDB": {
+      "test_rows": 23,
+      "validation_rows": 10,
+      "verdict": "confirmed_cross_split_feature_identity",
+      "pairs": [
+        {
+          "rows": [
+            15,
+            265
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                15,
+                265
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(C)=CCC/C(C)=C\\CO",
+                "CC(C)=CCC/C(C)=C/CO"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            1073,
+            2921
+          ],
+          "splits": [
+            "train",
+            "val"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                1073,
+                2921
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CCCCOC(=O)/C=C/C(=O)OCCCC",
+                "CCCCOC(=O)/C=C\\C(=O)OCCCC"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            1439,
+            4015,
+            8687
+          ],
+          "splits": [
+            "test",
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                1439,
+                4015
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C/C=C/CC",
+                "C/C=C\\CC"
+              ]
+            },
+            {
+              "rows": [
+                1439,
+                8687
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C/C=C/CC",
+                "CC=CCC"
+              ]
+            },
+            {
+              "rows": [
+                4015,
+                8687
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C/C=C\\CC",
+                "CC=CCC"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            1889,
+            4340
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                1889,
+                4340
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C/C=C/C(=O)O",
+                "C/C=C\\C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            2065,
+            8706,
+            9774
+          ],
+          "splits": [
+            "train",
+            "val",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                2065,
+                8706
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "Cl/C=C/Cl",
+                "ClC=CCl"
+              ]
+            },
+            {
+              "rows": [
+                2065,
+                9774
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "Cl/C=C/Cl",
+                "Cl/C=C\\Cl"
+              ]
+            },
+            {
+              "rows": [
+                8706,
+                9774
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "ClC=CCl",
+                "Cl/C=C\\Cl"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            2088,
+            3146
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                2088,
+                3146
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(C)(CO)C(O)C(=O)NCCCO",
+                "CC(C)(CO)[C@@H](O)C(=O)NCCCO"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            2220,
+            7212
+          ],
+          "splits": [
+            "train",
+            "val"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                2220,
+                7212
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "NC(=O)CC[C@H](N)C(=O)O",
+                "NC(=O)CCC(N)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            2221,
+            4236,
+            4266,
+            5135
+          ],
+          "splits": [
+            "train",
+            "train",
+            "val",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                2221,
+                4236
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC[C@H](C)[C@H](N)C(=O)O",
+                "CCC(C)C(N)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                2221,
+                4266
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC[C@H](C)[C@H](N)C(=O)O",
+                "CC[C@H](C)[C@@H](N)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                2221,
+                5135
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC[C@H](C)[C@H](N)C(=O)O",
+                "CC[C@@H](C)[C@H](N)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                4236,
+                4266
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CCC(C)C(N)C(=O)O",
+                "CC[C@H](C)[C@@H](N)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                4236,
+                5135
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CCC(C)C(N)C(=O)O",
+                "CC[C@@H](C)[C@H](N)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                4266,
+                5135
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC[C@H](C)[C@@H](N)C(=O)O",
+                "CC[C@@H](C)[C@H](N)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            2315,
+            2876
+          ],
+          "splits": [
+            "train",
+            "val"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                2315,
+                2876
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CCCCC(CC)COC(=O)[C@H](C)O",
+                "CCCCC(CC)COC(=O)C(C)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            2538,
+            8724,
+            9860
+          ],
+          "splits": [
+            "test",
+            "train",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                2538,
+                8724
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C/C=C\\C=O",
+                "CC=CC=O"
+              ]
+            },
+            {
+              "rows": [
+                2538,
+                9860
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C/C=C\\C=O",
+                "C/C=C/C=O"
+              ]
+            },
+            {
+              "rows": [
+                8724,
+                9860
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC=CC=O",
+                "C/C=C/C=O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            3695,
+            7845
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                3695,
+                7845
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "O=C(CO)[C@@H](O)[C@H](O)[C@H](O)CO",
+                "O=C(CO)C(O)C(O)C(O)CO"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            3912,
+            5131
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                3912,
+                5131
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(=O)N[C@H](C(=O)O)C(C)C",
+                "CC(=O)NC(C(=O)O)C(C)C"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4063,
+            9924
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4063,
+                9924
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CNC(=O)O/N=C/C(C)(C)SC",
+                "CNC(=O)ON=CC(C)(C)SC"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4331,
+            7817
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4331,
+                7817
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CCC[C@@H](N)C(=O)O",
+                "CCCC(N)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4346,
+            7830
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4346,
+                7830
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "O=C(O)/C=C\\C=C/C(=O)O",
+                "O=C(O)/C=C/C=C/C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4376,
+            4585,
+            6469
+          ],
+          "splits": [
+            "train",
+            "test",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4376,
+                4585
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "O=C(O)[C@@H](O)[C@@H](O)[C@@H](O)[C@@H](O)C(=O)O",
+                "O=C(O)[C@@H](O)[C@@H](O)[C@@H](O)[C@H](O)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                4376,
+                6469
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "O=C(O)[C@@H](O)[C@@H](O)[C@@H](O)[C@@H](O)C(=O)O",
+                "O=C(O)[C@H](O)[C@@H](O)[C@@H](O)[C@@H](O)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                4585,
+                6469
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "O=C(O)[C@@H](O)[C@@H](O)[C@@H](O)[C@H](O)C(=O)O",
+                "O=C(O)[C@H](O)[C@@H](O)[C@@H](O)[C@@H](O)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4415,
+            5761,
+            8890
+          ],
+          "splits": [
+            "test",
+            "train",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4415,
+                5761
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "Br/C=C\\Br",
+                "Br/C=C/Br"
+              ]
+            },
+            {
+              "rows": [
+                4415,
+                8890
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "Br/C=C\\Br",
+                "BrC=CBr"
+              ]
+            },
+            {
+              "rows": [
+                5761,
+                8890
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "Br/C=C/Br",
+                "BrC=CBr"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4534,
+            7815,
+            8707
+          ],
+          "splits": [
+            "test",
+            "train",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4534,
+                7815
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "I/C=C\\I",
+                "I/C=C/I"
+              ]
+            },
+            {
+              "rows": [
+                4534,
+                8707
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "I/C=C\\I",
+                "IC=CI"
+              ]
+            },
+            {
+              "rows": [
+                7815,
+                8707
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "I/C=C/I",
+                "IC=CI"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4839,
+            5668,
+            9545
+          ],
+          "splits": [
+            "train",
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4839,
+                5668
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(=O)N[C@@H](CC(C)C)C(=O)O",
+                "CC(=O)N[C@H](CC(C)C)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                4839,
+                9545
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(=O)N[C@@H](CC(C)C)C(=O)O",
+                "CC(=O)NC(CC(C)C)C(=O)O"
+              ]
+            },
+            {
+              "rows": [
+                5668,
+                9545
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(=O)N[C@H](CC(C)C)C(=O)O",
+                "CC(=O)NC(CC(C)C)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            4999,
+            5453
+          ],
+          "splits": [
+            "train",
+            "val"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                4999,
+                5453
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C[C@@H](Cl)[C@@H](C)Cl",
+                "CC(Cl)C(C)Cl"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5141,
+            9035
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5141,
+                9035
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(C)C[C@H](N)C(=O)NCC(=O)NCC(=O)O",
+                "CC(C)CC(N)C(=O)NCC(=O)NCC(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5158,
+            8619
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5158,
+                8619
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "OCC(O)C(O)C(O)C(O)C(O)CO",
+                "OC[C@H](O)[C@@H](O)C(O)[C@H](O)[C@H](O)CO"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5179,
+            7821
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5179,
+                7821
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "C[C@H](CC(=O)O)C(=O)O",
+                "CC(CC(=O)O)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5211,
+            5583
+          ],
+          "splits": [
+            "val",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5211,
+                5583
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "O=C(O)C[C@@H](Cl)C(=O)O",
+                "O=C(O)CC(Cl)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5417,
+            5737,
+            5948
+          ],
+          "splits": [
+            "val",
+            "train",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5417,
+                5737
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "NC(=O)N/N=C/C(O)C(O)C(O)C(O)CO",
+                "NC(=O)NN=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO"
+              ]
+            },
+            {
+              "rows": [
+                5417,
+                5948
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "NC(=O)N/N=C/C(O)C(O)C(O)C(O)CO",
+                "NC(=O)NN=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO"
+              ]
+            },
+            {
+              "rows": [
+                5737,
+                5948
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "NC(=O)NN=C[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO",
+                "NC(=O)NN=C[C@@H](O)[C@@H](O)[C@H](O)[C@H](O)CO"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5726,
+            9823
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5726,
+                9823
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CNC(=O)O/N=C(\\SC)C(=O)N(C)C",
+                "CNC(=O)ON=C(SC)C(=O)N(C)C"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5825,
+            9831
+          ],
+          "splits": [
+            "train",
+            "test"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5825,
+                9831
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CCNP(=S)(OC)O/C(C)=C\\C(=O)OC(C)C",
+                "CCNP(=S)(OC)OC(C)=CC(=O)OC(C)C"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5928,
+            8833
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5928,
+                8833
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CNC(=O)O/N=C(/CSC)C(C)(C)C",
+                "CNC(=O)ON=C(CSC)C(C)(C)C"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            5944,
+            8870
+          ],
+          "splits": [
+            "train",
+            "val"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                5944,
+                8870
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "COC(C)(C)CCCC(C)C/C=C/C(C)=C/C(=O)OC(C)C",
+                "COC(C)(C)CCCC(C)CC=CC(C)=CC(=O)OC(C)C"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            6036,
+            9013
+          ],
+          "splits": [
+            "test",
+            "train"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                6036,
+                9013
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC[C@H](C)[C@@H](NC(C)=O)C(=O)O",
+                "CCC(C)C(NC(C)=O)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        },
+        {
+          "rows": [
+            7076,
+            7208
+          ],
+          "splits": [
+            "train",
+            "val"
+          ],
+          "comparisons": [
+            {
+              "rows": [
+                7076,
+                7208
+              ],
+              "verdict": "stereoisomer_pair",
+              "smiles": [
+                "CC(C)(S)[C@@H](N)C(=O)O",
+                "CC(C)(S)C(N)C(=O)O"
+              ]
+            }
+          ],
+          "scaffold": [
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  }
+}

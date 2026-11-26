@@ -1,0 +1,56 @@
+{
+  "policy": "Murcko scaffold groups; 20% test, 10% validation by scaffold; seed=42; no scaffold may cross splits",
+  "seed": 42,
+  "targets": {
+    "bace1": {
+      "file": "split_bace1.csv",
+      "sha256": "7c218632949a9cd72b070e6b41e9f77f83d9d41c4bfc6671543eb191f6c8ecf3",
+      "counts": {
+        "train": 5656,
+        "test": 1618,
+        "val": 809
+      },
+      "acyclic_group_policy": "acyclic molecules use their full canonical SMILES as the group key (never pooled into one empty-scaffold group)",
+      "scaffold_counts": {
+        "train": 2135,
+        "val": 324,
+        "test": 495
+      },
+      "scaffold_overlap": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      },
+      "overlap_examples": {
+        "train_test": [],
+        "train_val": [],
+        "val_test": []
+      }
+    },
+    "gsk3b": {
+      "file": "split_gsk3b.csv",
+      "sha256": "dffdad27938c1e385179a5d301208255be4474853ed9afff00826961a46eb8b9",
+      "counts": {
+        "train": 2838,
+        "test": 822,
+        "val": 411
+      },
+      "acyclic_group_policy": "acyclic molecules use their full canonical SMILES as the group key (never pooled into one empty-scaffold group)",
+      "scaffold_counts": {
+        "train": 1239,
+        "val": 210,
+        "test": 378
+      },
+      "scaffold_overlap": {
+        "train_test": 0,
+        "train_val": 0,
+        "val_test": 0
+      },
+      "overlap_examples": {
+        "train_test": [],
+        "train_val": [],
+        "val_test": []
+      }
+    }
+  }
+}
